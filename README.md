@@ -86,10 +86,6 @@ An AI-powered mock interview platform focused on interview performance and behav
 
 **Focus:** Speech analysis and interview performance.
 
-### 4. Visitor Management System
-
-A software application designed to manage visitor information and records.
-
 ---
 
 ## Currently Learning
