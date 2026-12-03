@@ -86,6 +86,12 @@ An AI-powered mock interview platform focused on interview performance and behav
 
 **Focus:** Speech analysis and interview performance.
 
+### 4. ESP32-Wireless Mesh Network for Emergency Communication in Rural Villages
+
+It is a full-stack software simulation of an off-grid, zero-internet disaster communication system.
+
+**Focus:** MultiHop Routing ,Dynamic Failover & Self-Healing and Reliability & Traffic Control
+
 ---
 
 ## Currently Learning
